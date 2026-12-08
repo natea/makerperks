@@ -1,0 +1,68 @@
+draft: false
+provider_slug: liite
+summary: "Websites, link-in-bio pages, file hosting and short links in one account"
+title: Liite for Startups
+meta_title: 60% Off Liite Pro and Business for Startups
+intro: Startups founded less than 2 years ago that have raised less than $1M get
+  60% off Liite Pro and Business on yearly billing.
+description: Liite puts a launch page, a company website, uploaded HTML or PDF
+  sites and short links with QR codes online from one account. Its startup offer
+  gives young, early-stage companies 60% off the yearly Pro and Business plans
+  (Pro $28.80 a year instead of $72, Business $57.60 instead of $144). Every
+  application is checked by hand, and the approval is renewed each year while
+  the company still qualifies.
+status: Active
+tags:
+  - hosting
+  - web
+  - no-code
+  - marketing
+  - saas
+url: https://liite.co/startups
+value_type: discount
+currency: USD
+max_value: 60
+community_notes: []
+tiers:
+  - name: 60% off yearly Pro and Business
+    intro: Startups founded less than 2 years ago with less than $1M raised get 60%
+      off Pro or Business when billed yearly.
+    max_value: 60
+    url: https://liite.co/startups
+    benefits:
+      - 60% off Pro ($28.80 a year instead of $72)
+      - 60% off Business ($57.60 a year instead of $144)
+      - Custom domain, multi-page sites and uploaded HTML, zip or PDF sites
+      - Short links with QR codes, forms and cookie-free analytics
+    benefits_level: 1
+    duration:
+      - 1 year, renewable while the company qualifies
+    eligibility:
+      - Company founded less than 2 years ago
+      - Less than $1M raised in total (bootstrapped companies qualify)
+      - Any team size, any country
+      - Yearly billing only; one discounted workspace per company
+    effort_level: 1
+    steps_to_apply:
+      - name: Create a Liite account
+        description: Sign up on the free plan.
+        action: Sign Up
+        action_url: https://liite.co/signup
+      - name: Apply from Billing
+        description: Open Billing, choose the startup discount and give the company's
+          name, website, founding month and funding. Applications are checked by
+          hand, usually within 2 working days.
+        action: Apply Now
+        action_url: https://liite.co/startups
+faq:
+  - question: Is monthly billing discounted?
+    answer: No. The discount applies to yearly Pro and Business only.
+  - question: What happens after a year?
+    answer: An approval lasts 365 days. Startups verify again to keep the discount,
+      as long as the company still qualifies.
+audience:
+  - startup
+region: global
+sources:
+  - makerperks
+verified: "2026-12-08"
