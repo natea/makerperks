@@ -1,0 +1,25 @@
+provider_slug: nexusbro
+title: NexusBro SeekerPro at $9.99 a month for life, instead of $15.99
+summary: "Website checks with fix prompts you can copy: SeekerPro at $9.99 a month for life, instead of $15.99"
+intro: Paste any URL and get a fix prompt you can copy.
+description: "Paste any URL. NexusBro checks SEO, speed, accessibility and security, and gives you a fix prompt you can copy. No code needed: choose the Founding price on the page. Founding spots are limited. You can also run free audits."
+url: https://nexusbro.com/membership?utm_source=makerperks&utm_medium=perk
+value_type: discount
+currency: USD
+max_value: 37
+audience:
+  - startup
+  - indie
+tags:
+  - seo
+  - website audit
+  - dev tools
+aggregator: true
+unlocks:
+  - aws
+  - microsoft
+  - google
+  - elevenlabs
+sources:
+  - makerperks
+verified: 2026-12-27
