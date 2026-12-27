@@ -14,12 +14,6 @@ tags:
   - seo
   - website audit
   - dev tools
-aggregator: true
-unlocks:
-  - aws
-  - microsoft
-  - google
-  - elevenlabs
 sources:
   - makerperks
 verified: 2026-12-27
